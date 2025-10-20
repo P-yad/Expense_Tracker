@@ -1,118 +1,274 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
-1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 5 0 R
->>
-endobj
-2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
-endobj
-3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
-endobj
-4 0 obj
-<<
-/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker with Chart</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #A6C8FF 0%, #4C8CFF 100%);
+    }
+    #welcome-screen { text-align: center; color: white; }
+    #welcome-screen h1 { font-size: 3em; margin-bottom: 20px; }
+    #start-btn {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #FFD700;
+      color: #000;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    #start-btn:hover { background: #FFA500; transform: scale(1.05); }
 
->> 
-  /Type /Page
->>
-endobj
-5 0 obj
-<<
-/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
->>
-endobj
-6 0 obj
-<<
-/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
+    #login-screen {
+      display: none;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+    #login-screen input, #login-screen button {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    #login-btn { background: #007BFF; color: white; border: none; cursor: pointer; }
+    #login-btn:hover { background: #0056b3; }
 
->> 
-  /Type /Page
->>
-endobj
-7 0 obj
-<<
-/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
+    .container {
+      display: none;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      width: 90%;
+      max-width: 700px;
+      animation: fadeIn 0.5s ease-in-out;
+      position: relative;
+      overflow-y: auto;
+      max-height: 90vh;
+    }
 
->> 
-  /Type /Page
->>
-endobj
-8 0 obj
-<<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
->>
-endobj
-9 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20251019083909+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20251019083909+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
->>
-endobj
-10 0 obj
-<<
-/Count 3 /Kids [ 4 0 R 6 0 R 7 0 R ] /Type /Pages
->>
-endobj
-11 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 399
->>
-stream
-Gat=&_+qj4'YO/jk(kA8h1a:o%0N,V;:u=3*_Q;X$e]CQ/rBM>9._D%<+91>Q^KdNB!NE#%r^;u!tQ%=;[tE&=5^cr#<B[i#4DS2R;mhG&&KS0,_!W5X9!,Lpg&?3'7EF=[01_pck>?2`*(/jOa(-nkY+/i1,VAO1u"24Hs\t`6]<^r=qq6^Xish6!ia:[+?,CkhHCo)W7sqg.(/3Q(fchQdqjH.h=5A&EY5^gI"Z,shdZ3_+r"mQF!tHEkf8?`!I\+P.B<d-)<&]')p0.,W%+peWjJ-C><=CK=%l;]%$C4SO&do[lURk1c_7<7GP`2ic$)g_S>.(Ir=H/jEbFp0C3od-8WWoCgmG+k3_dVf>[8@T>k,9U2kQp,BpCP=%j@<rc42#m">JuE.0~>endstream
-endobj
-12 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1936
->>
-stream
-Gat%#9lo&I&A@sBlr!"<[&?dTQd2D3Rrk/Y)65pr!g/S#(aN2`[*&=C^'28&>BV?g)/1K!]5JL(h_&E-iY.+9,U[oQU%=b@iYcTV'JH0aD/STaF8#'*h!SESd!?9o(DiDS3.Zct=KqZYS;hl:31.V5N8b4'24LkE;&mu]_HW4)M-$R!8"4G(q1Ti:`TPmqlloW@:7a&>VUL"Y2?.[/D@dqX3!?Pp#X0!a9e,H*fkfea-_-fn,*=;pN7I0[E`%Y+.eZh6lV&HYm8P6d6orJDUTI3`/kJlKX$gArX.:O1TX9`jBL\U_;3UTO.LY^b,[DjEYHD<W_I5$M-!A$CPa6_,H[!7lWS6`=;JE>m<<9<=aTM#'R8gV=,QB9*iNOW1,_?)^>^8`c!,fStM6f'r+sgg&gfGDsJYu&l?7*,']8/A5V!H$(DgfMuV5:fXH'sjm\RR#4kXTm@'Tb<[a4m%<WCo-N3TQ,M;Ikn],Z<7OjZ#41BcW.f5U[?S3=0,ib#]@P8<-pu(V43\n5<H]9dZH"=_c4eNm\0se@sl6,3/oSE']Gdo.ZS%e&s^Wi9Ch08ur_uDiG?(&t$-X)'cQ';I2Mp(uZEonAmmrbg5L,-Wq^lZ3\EH0T+\Wb:1%ap'Y,0/b98rXgpZ3WdR>l087_e+@t1?.2i3=mZ"D1QV>?U:a'lA,"&,r'tFHE+-(`/Fp>LAO&DHd%:1Aa@C4_>PLKYA5oPD,g-fp9?1_1Z/_@%:G.R71b=02<F-St:REI8.Xh>#E8i&U>A\M@A9<X5gC3`\[Sg+9\"Nok(:;HP.UXKr`LO2omiXZZ5L#5[RA,-#NhGqaiNHBU\J8:9X<'i5`*?Z8WY]<fbrAPus\WBX(?p#h\I,K*NJ+Ti1E[a0'PgI*d-8@eI;H.Opn;@2t;O!di9keg7_E(2`J;TQqI!:6.eq:ihX=mW:1>`9blCC&:9h<Kq1f0=fOZ4JNJr:'K\LDo\D4R=V\O`"WGc6kM6HM1l+=p$D"7J^5.42r)B-:s\I)YpCd\/a`FQ_;r^fUFks(Dn,X*s-p+G9Aa@^MGR]V#Pjfk'@IW/`JDNJp%u,C6%M/>foqgja47(L--tT25*$#Td$,CCoK*R_l&+K':e#!p?<>aq_V!aM7>dk*ut<gcq.>K0hf,0'*<#jS;)ZR3H-KntJq1UN2XHl?fQGgFD#PW.L>$3sNa3(V.D2MFOpSc+OfO-(/b*ouYKG=B!/l]'16>IQ3UFRL-2g"1J<E;VFJr)>M7skM%`iG'>mB5K'>,9<9Uk"5lXO\HUg85M(*dDo[KA,bPJrY0AUcQM,kYHRm5IQo0J<g"$Fu[aDG_mZ#TKRo!61GA&Qi;fO&R^&;9R_a3Ddl>0.sg-_R%KJ79cOFX^kdGLnrJaR#/!(2L"TG0BgJSHrg;]k1\l"cL)4MLULA9(iqk>>=NNB"TX@(M:4VZG"R_pW<#<gP1&EV$aIm8.0P^`nUF-KPA_M'ZSo%.cp)NVeSeg"fcO!>n<#UOaon<=P2'J(N1jBNlT?EBe>QPU!1uKVn:2JHVHliY&#)m_%R`B-tM^/c.F]!lJ!c#SA"o`B8qaP5G@\nS&gK>^^%@lP))c6oI^BcfQE0g6eQQ,c.95.a#mE.MB1^hoq-[Hp:i<g6H<mD[Zj-l-CINVbJ,UEkBErPi8T0NEhb3!p.c$A;iuniu;0V/"36';:9<-a*fP#W@;HUNU;Frhj+4DD;Qn)g%<gT*Nq,GfWe3ga!.84DM7hdniVN=3B!Q!pFdr@Qf@ZKhd,BB?QHXA\nP+Z=n>N&7Xt>8:_Dd&TBs'6M64%bBS6(DLn/HsNq(Tq#n77q4H!fT20iLC]q!u&rG0_bS/K=-Nn4CrD2ll1GqU"I^,iUl*@cl7QG`@(XcIg0C)S35HGf%R"`'Z]d$L@5NX@?LqY9dJGWBF0=g+:4e(Ob@B4tE~>endstream
-endobj
-13 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 956
->>
-stream
-Gat=(9i'M/&A@Zck0b_YaYn;^-g<2oTW"tb_.kW.2YK+:f^+@KFjfp6GK'Y^-m*28ag1[$]f5Op-A"EE;=i)"!!aCS5E6kD+Y+^.6iu%S36Lr4p7g<*UG7^j8;tTQ1#8L^I^@uKHZV2]iTT9aTON_s$l-eke/8TQ7pkT?6(.jeb3-2,b*mb"Xrr)3<8Znb8/I=UH;"!G.inB=XlkoW7QW%5<RaF%2H$gf@HD=0@Cnj&9DVt)!C#!:Rc#i/P$BI]9s18r\WI@2qOR'0Rc(7_n9'^#-N,l"g7$Sm\;R+\HZZsL.5Zb8$95,_en>i_6((sk7fe;PE\9M,hjV2ueu2q2:bEXnLONfo=)3Hj]il9#66FgQG-0gOX1\Uhl"Q2%8IF9Z<4@/00R9>!J.'tJLmJaG%T<s(POLldDZ-'t.4)g9b1GuTj%/g7Afm$;mFHd>IIqT7L@UlqR9u.t(L%u#8blXiV?8-!go9WEAkg,cX-C.qAc]G!YZ7V0cFM.d=mPK#UFk"NAXsfA#1;rmDfs=(p&[tkbag69rD921(fX7!V,9:k7sB\\h:l&0M\]L!<gjLV+C-VNV%&D*3ZHRPKl%Wf'SVE.(df0Nf<>'59V-+"@@Y'c:f$sMimo`E\g0fG,'u-Xaj]Uui-t"S+_`uGet&6'k2$Dt:*ec5fo>5_-K)0Cp\X!oIIYr^!?\.B938n0eR?qQkI=R&&J,?FK[_>Q7d._Dp2>-3H&N[O)#%u^!HLo$Wo0OqOT`I&4kIhX%GO.`7?FCR`)m;;=-f`g_o+:I9\W>+SFT3"lF`Mb_>[GfB?oY@pS9,s!K!HaqHli%q4),AYgJ,405MMN@("o_pN?94VKA$%=>:IM*crI#.k33?<s$+s-VeQ*+-e1L_e*r"+KdiNW5a,8m-8@&6pb]Aac,@"Hrn%JqJMHni:$j3%,Y+VMkuj6-\!s;m/7.V"5d5~>endstream
-endobj
-xref
-0 14
-0000000000 65535 f 
-0000000073 00000 n 
-0000000124 00000 n 
-0000000231 00000 n 
-0000000343 00000 n 
-0000000548 00000 n 
-0000000625 00000 n 
-0000000830 00000 n 
-0000001035 00000 n 
-0000001104 00000 n 
-0000001387 00000 n 
-0000001459 00000 n 
-0000001949 00000 n 
-0000003977 00000 n 
-trailer
-<<
-/ID 
-[<165995cf29433cf3126c677ff0d83ad8><165995cf29433cf3126c677ff0d83ad8>]
-% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+    h1 { text-align: center; color: #333; margin-bottom: 10px; }
+    #date-time { text-align: center; font-size: 16px; color: #444; margin-bottom: 15px; font-weight: bold; }
 
-/Info 9 0 R
-/Root 8 0 R
-/Size 14
->>
-startxref
-5024
-%%EOF
+    form { display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; }
+    input, select, button { padding: 10px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background: #007BFF; color: white; border: none; cursor: pointer; }
+    button:hover { background: #0056b3; }
+
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+    table, th, td { border: 1px solid #ddd; }
+    th, td { padding: 8px; text-align: left; }
+    th { background: #007BFF; color: white; }
+
+    .total { text-align: right; margin-top: 10px; font-weight: bold; font-size: 18px; }
+    .delete-btn { background: red; color: white; border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+    .delete-btn:hover { background: darkred; }
+
+    .chart-container {
+      margin-top: 20px;
+      text-align: center;
+    }
+    canvas {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+  <div id="welcome-screen">
+    <h1>Welcome to Expense Tracker</h1>
+    <button id="start-btn">Start</button>
+  </div>
+
+  <div id="login-screen">
+    <h1>Login</h1>
+    <input type="text" id="name" placeholder="Enter Your Name" required />
+    <input type="email" id="email" placeholder="Enter Your Email" required />
+    <input type="password" id="password" placeholder="Enter Password" required />
+    <button id="login-btn">Login</button>
+  </div>
+
+  <div class="container" id="main-container">
+    <h1 id="user-title">Expense Tracker</h1>
+    <div id="date-time"></div>
+    <form id="expense-form">
+      <input type="text" id="title" placeholder="Expense Title" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Entertainment">Entertainment</option>
+        <option value="Other">Other</option>
+      </select>
+      <button type="submit">Add Expense</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Amount</th>
+          <th>Category</th>
+          <th>Date & Time</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="expense-list"></tbody>
+    </table>
+    <div class="total" id="total-amount">Total: $0</div>
+
+    <div class="chart-container">
+      <h2>Expense Distribution</h2>
+      <canvas id="expenseChart"></canvas>
+    </div>
+  </div>
+
+  <script>
+    const welcomeScreen = document.getElementById("welcome-screen");
+    const startBtn = document.getElementById("start-btn");
+    const loginScreen = document.getElementById("login-screen");
+    const loginBtn = document.getElementById("login-btn");
+    const mainContainer = document.getElementById("main-container");
+    const userTitle = document.getElementById("user-title");
+    const dateTimeDisplay = document.getElementById("date-time");
+    const ctx = document.getElementById("expenseChart");
+
+    let chart;
+
+    startBtn.addEventListener("click", () => {
+      welcomeScreen.style.display = "none";
+      loginScreen.style.display = "block";
+    });
+
+    loginBtn.addEventListener("click", () => {
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (name && email && password) {
+        localStorage.setItem("user", JSON.stringify({ name, email }));
+        loginScreen.style.display = "none";
+        mainContainer.style.display = "block";
+        userTitle.textContent = `${name}'s Expense Tracker`;
+        startDateTime();
+        renderExpenses();
+      } else {
+        alert("Please fill all fields!");
+      }
+    });
+
+    function startDateTime() {
+      function updateDateTime() {
+        const now = new Date();
+        const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+        const day = days[now.getDay()];
+        const date = now.toLocaleDateString();
+        const time = now.toLocaleTimeString();
+        dateTimeDisplay.textContent = `${day}, ${date} | ${time}`;
+      }
+      updateDateTime();
+      setInterval(updateDateTime, 1000);
+    }
+
+    const form = document.getElementById("expense-form");
+    const titleInput = document.getElementById("title");
+    const amountInput = document.getElementById("amount");
+    const categoryInput = document.getElementById("category");
+    const expenseList = document.getElementById("expense-list");
+    const totalAmount = document.getElementById("total-amount");
+
+    let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
+
+    function renderExpenses() {
+      expenseList.innerHTML = "";
+      let total = 0;
+      const categoryTotals = {};
+
+      expenses.forEach((expense, index) => {
+        total += parseFloat(expense.amount);
+        categoryTotals[expense.category] = (categoryTotals[expense.category] || 0) + parseFloat(expense.amount);
+
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${expense.title}</td>
+          <td>$${expense.amount}</td>
+          <td>${expense.category}</td>
+          <td>${expense.dateTime}</td>
+          <td><button class="delete-btn" onclick="deleteExpense(${index})">Delete</button></td>
+        `;
+        expenseList.appendChild(tr);
+      });
+
+      totalAmount.textContent = `Total: $${total.toFixed(2)}`;
+      localStorage.setItem("expenses", JSON.stringify(expenses));
+      updateChart(categoryTotals);
+    }
+
+    function updateChart(data) {
+      const labels = Object.keys(data);
+      const values = Object.values(data);
+
+      if (chart) chart.destroy();
+      chart = new Chart(ctx, {
+        type: "pie",
+        data: {
+          labels: labels,
+          datasets: [{
+            data: values,
+            backgroundColor: ["#FF6384", "#36A2EB", "#FFCE56", "#4BC0C0", "#9966FF"],
+          }],
+        },
+        options: {
+          responsive: true,
+          plugins: { legend: { position: "bottom" } },
+        },
+      });
+    }
+
+    function deleteExpense(index) {
+      expenses.splice(index, 1);
+      renderExpenses();
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const now = new Date();
+      const dateTime = now.toLocaleString();
+      const newExpense = {
+        title: titleInput.value,
+        amount: parseFloat(amountInput.value).toFixed(2),
+        category: categoryInput.value,
+        dateTime: dateTime
+      };
+      expenses.push(newExpense);
+      renderExpenses();
+      form.reset();
+      mainContainer.scrollTop = 0;
+    });
+
+    renderExpenses();
+  </script>
+</body>
+</html>
